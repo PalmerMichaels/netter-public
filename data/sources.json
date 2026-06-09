@@ -1,0 +1,42 @@
+{
+  "sites": [
+    { "id": "site-north", "name": "Northview Care", "region": "north", "beds": 86 },
+    { "id": "site-river", "name": "Riverbend Care", "region": "east", "beds": 72 },
+    { "id": "site-harbor", "name": "Harbor House", "region": "west", "beds": 64 }
+  ],
+  "invoices": [
+    { "id": "inv-1001", "siteId": "site-north", "accountId": "acct-a", "amount": 3200, "issuedDay": 1, "dueDay": 14 },
+    { "id": "inv-1002", "siteId": "site-river", "accountId": "acct-b", "amount": 1450, "issuedDay": 2, "dueDay": 16 },
+    { "id": "inv-1003", "siteId": "site-harbor", "accountId": "acct-c", "amount": 5700, "issuedDay": 3, "dueDay": 15 },
+    { "id": "inv-1004", "siteId": "site-north", "accountId": "acct-d", "amount": 890, "issuedDay": 5, "dueDay": 12 }
+  ],
+  "payments": [
+    { "id": "pay-9001", "accountId": "acct-a", "amount": 3200, "receivedDay": 8, "memo": "Northview invoice 1001" },
+    { "id": "pay-9002", "accountId": "acct-b", "amount": 900, "receivedDay": 17, "memo": "partial remittance" },
+    { "id": "pay-9003", "accountId": "acct-x", "amount": 420, "receivedDay": 11, "memo": "unmatched deposit" }
+  ],
+  "occupancy": [
+    { "siteId": "site-north", "day": 1, "occupiedBeds": 75 },
+    { "siteId": "site-north", "day": 2, "occupiedBeds": 77 },
+    { "siteId": "site-north", "day": 3, "occupiedBeds": 79 },
+    { "siteId": "site-river", "day": 1, "occupiedBeds": 59 },
+    { "siteId": "site-river", "day": 2, "occupiedBeds": 58 },
+    { "siteId": "site-river", "day": 3, "occupiedBeds": 61 },
+    { "siteId": "site-harbor", "day": 1, "occupiedBeds": 58 },
+    { "siteId": "site-harbor", "day": 2, "occupiedBeds": 60 },
+    { "siteId": "site-harbor", "day": 3, "occupiedBeds": 62 }
+  ],
+  "staffEvents": [
+    { "siteId": "site-north", "employeeId": "emp-1", "type": "absence", "day": 1, "hours": 8 },
+    { "siteId": "site-north", "employeeId": "emp-1", "type": "absence", "day": 3, "hours": 8 },
+    { "siteId": "site-north", "employeeId": "emp-1", "type": "absence", "day": 5, "hours": 8 },
+    { "siteId": "site-river", "employeeId": "emp-2", "type": "overtime", "day": 4, "hours": 12 },
+    { "siteId": "site-harbor", "employeeId": "emp-3", "type": "overtime", "day": 2, "hours": 3 }
+  ],
+  "retailCustomers": [
+    { "id": "cust-1", "region": "north", "loyaltyMonths": 28, "monthlySpend": 410, "visits": 9, "publicSegmentSignal": "urban" },
+    { "id": "cust-2", "region": "east", "loyaltyMonths": 4, "monthlySpend": 85, "visits": 2, "publicSegmentSignal": "suburban" },
+    { "id": "cust-3", "region": "west", "loyaltyMonths": 16, "monthlySpend": 240, "visits": 5, "publicSegmentSignal": "commuter" },
+    { "id": "cust-4", "region": "north", "loyaltyMonths": 7, "monthlySpend": 330, "visits": 6, "publicSegmentSignal": "urban" }
+  ]
+}
